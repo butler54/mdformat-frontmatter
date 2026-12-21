@@ -12,29 +12,29 @@ agents:
       model: gateway/rits/zai-org/glm-5-3
       effort: high
     - name: fix
-      model: gateway/rits/zai-org/glm-5-3
+      model: gateway/rits/Amazon-FMR/Ergo
       effort: high
     - name: review
-      model: gateway/rits/zai-org/glm-5-3
+      model: gateway/rits/Amazon-FMR/Ergo
       effort: high
       subagents:
         challenger: gateway/rits/zai-org/glm-5-3
-        correctness: gateway/rits/zai-org/glm-5-3
+        correctness: gateway/rits/Amazon-FMR/Ergo
         cross-repo-contracts: gateway/rits/thinkingmachines/Inkling-2-Small
-        docs-currency: gateway/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
+        docs-currency: gateway/rits/thinkingmachines/Inkling-2-Small
         intent-coherence: gateway/rits/thinkingmachines/Inkling-2-Small
         risk-assessment: gateway/rits/thinkingmachines/Inkling-2-Small
-        security: gateway/rits/zai-org/glm-5-3
-        security-triage: gateway/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
-        style-conventions: gateway/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
-        user-experience: gateway/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
+        security: gateway/rits/Amazon-FMR/Ergo
+        security-triage: gateway/rits/thinkingmachines/Inkling-2-Small
+        style-conventions: gateway/rits/thinkingmachines/Inkling-2-Small
+        user-experience: gateway/rits/thinkingmachines/Inkling-2-Small
     - name: retro
       model: gateway/rits/thinkingmachines/Inkling-2-Small
       effort: high
       subagents:
         default: gateway/rits/zai-org/glm-5-3
     - name: prioritize
-      model: gateway/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
+      model: gateway/rits/thinkingmachines/Inkling-2-Small
       effort: high
 allowed_remote_resources:
     - https://raw.githubusercontent.com/fullsend-ai/fullsend/
@@ -44,7 +44,7 @@ inference:
         url: https://api.enmaas.devshift.net
         auth: api-key
         models:
-            rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4:
+            rits/Amazon-FMR/Ergo:
                 api: openai-completions
             rits/thinkingmachines/Inkling-2-Small:
                 api: openai-completions
