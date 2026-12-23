@@ -31,7 +31,7 @@ dynamic = ["version"]
 requires-python = ">=3.10"
 dependencies = [
     "mdformat >=1.0.0",
-    "mdit-py-plugins >=0.7.0",
+    "mdit-py-plugins >=0.8.0",
     "ruamel.yaml>=0.19.1"
 ]
 [project.urls]
